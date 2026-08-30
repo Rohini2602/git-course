@@ -1,2 +1,4 @@
 get the user data..
 Second line added 
+
+create an avatr for user 
